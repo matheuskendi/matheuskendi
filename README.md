@@ -16,8 +16,6 @@ Estou aprendendo Go e testes automatizados.<br>
 
 <ul>
   <li><b><a href="https://www.kindoor.com.br/">Kindoor</a></b>: plataforma de sinalização digital B2B (React, TypeScript, NestJS, PostgreSQL)</li>
-  <li><b><a href="LINK_CREATORPLANNER">CreatorPlanner AI</a></b>: [uma frase sobre o que faz] (integração com API de LLM)</li>
-  <li><b><a href="LINK_LEADS">Buscador Inteligente de Leads Locais</a></b>: [uma frase sobre o que faz] (Python)</li>
 </ul>
 
 <h2 align="left">Contato</h2>
